@@ -7,7 +7,7 @@ Email Me 👉 ✉️ **gupta.arpitkumar11112005@gmail.com** 😊😊
 - 🌱 **I’m currently learning: Advanced Python Development**
 - 🤔 **I’m looking for help with: My New AIML Project**
 - 💬 **Ask me about: Collaboration, Tech Support**
-- 📫 **How to reach me: gupta.arpitkumar11112005@gmail.com**
+- 📫 **How to reach me: [Portfolio](https://arpit-thedeveloper.github.io/portfolio/)**
 - 😄 **Pronouns: Arpit**
 - ⚡ **Fun fact: I ❤️ Swimming 🏊‍♀️**
 

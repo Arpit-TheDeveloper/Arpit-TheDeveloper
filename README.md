@@ -1,10 +1,10 @@
 # 💫 Hi 👋, I'm Arpit Gupta...!!
-**A passionate Backend Engineer || AIML Engineer || from India**
+**A passionate Backend Developer || AIML Enthusiast || from India**
 
 Email Me 👉 ✉️ **gupta.arpitkumar11112005@gmail.com** 😊😊
 
 - 🔭 **I’m currently working on: Django**
-- 🌱 **I’m currently learning: Advanced Python Development**
+- 🌱 **I’m currently learning: Backend Development**
 - 🤔 **I’m looking for help with: My New AIML Project**
 - 💬 **Ask me about: Collaboration, Tech Support**
 - 📫 **How to reach me: [Portfolio](https://arpit-thedeveloper.github.io/portfolio/)**

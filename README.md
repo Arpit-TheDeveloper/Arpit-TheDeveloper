@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Arpit Gupta...!!
-**A passionate Backend Developer || AIML Enthusiast || from India**
+**A passionate Backend Developer || AI ML Enthusiast || From India**
 
 Email Me 👉 ✉️ **gupta.arpitkumar11112005@gmail.com** 😊😊
 
